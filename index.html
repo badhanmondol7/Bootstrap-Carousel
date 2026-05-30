@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="mb-0">
+  <div id="carouselID" class="carousel slide carousel-fade" data-bs-ride="carousel">  <!--carousel fade dile fade hobe-->
+
+    <!-- for indicator --- {carousel inner er agey} -->
+     <div class="carousel-indicators">
+        <button class="active" data-bs-target="#carouselID" data-bs-slide-to="0"></button> <!--aktay active dilei hobe-->
+        <button data-bs-target="#carouselID" data-bs-slide-to="1"></button>
+        <button data-bs-target="#carouselID" data-bs-slide-to="2"></button>
+        <button data-bs-target="#carouselID" data-bs-slide-to="3"></button>
+     </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/summer.jpg" alt="summer" class="d-block w-100 img-fluid">
+        <div class="carousel-caption">
+          <h1>Summer</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque, rerum?</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/rainy season.jpg" alt="rainy season" class="d-block w-100 img-fluid">
+        <div class="carousel-caption">
+          <h1>Rainy Season</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque, rerum?</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/winter.jpg" alt="winter" class="d-block w-100 img-fluid">
+        <div class="carousel-caption">
+          <h1>Winter</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque, rerum?</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="img/spring.jpg" alt="spring" class="d-block w-100 img-fluid">
+        <div class="carousel-caption">
+          <h1>Spring</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque, rerum?</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- for preview and next button  -->
+    <button class="carousel-control-prev" data-bs-target="#carouselID" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" data-bs-target="#carouselID" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
